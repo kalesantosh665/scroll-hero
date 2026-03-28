@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/scroll-hero/static/css/main.d94ccbe5.css",
+    "main.js": "/scroll-hero/static/js/main.a21ee859.js",
+    "static/js/453.3dd9d040.chunk.js": "/scroll-hero/static/js/453.3dd9d040.chunk.js",
+    "index.html": "/scroll-hero/index.html",
+    "main.d94ccbe5.css.map": "/scroll-hero/static/css/main.d94ccbe5.css.map",
+    "main.a21ee859.js.map": "/scroll-hero/static/js/main.a21ee859.js.map",
+    "453.3dd9d040.chunk.js.map": "/scroll-hero/static/js/453.3dd9d040.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d94ccbe5.css",
+    "static/js/main.a21ee859.js"
+  ]
+}
